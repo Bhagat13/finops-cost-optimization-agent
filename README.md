@@ -206,6 +206,6 @@ By contributing to this project, you agree that your contributions will be licen
 - Update documentation as needed
 - Ensure all security best practices are followed
 
-## License
 
-This project is licensed under the Apache License 2.0 - see the [LICENSE](../../LICENSE) file for details.
+
+
